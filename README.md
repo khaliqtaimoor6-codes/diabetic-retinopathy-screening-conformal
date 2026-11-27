@@ -11,6 +11,14 @@ A fundus photo goes in. The system either reports a confident DR grade or refers
 
 > Research prototype, **not a medical device**.
 
+**Team** (AI2002 Artificial Intelligence, FAST-NUCES Islamabad, Fall 2026, Path A: Software-Based)
+
+| Name | Roll number |
+|---|---|
+| Taimoor Khaliq | 24i-3052 |
+| Ashar Ahmed | 24i-3072 |
+| Ali Haider Bajwa | 24i-3102 |
+
 ## Results (APTOS 2019 held-out test set, n = 363)
 
 | Metric | Result |
