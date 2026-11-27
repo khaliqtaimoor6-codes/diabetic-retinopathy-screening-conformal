@@ -1,0 +1,7 @@
+{
+  "model_name": "tf_efficientnet_b4.ns_jft_in1k",
+  "img_size": 384,
+  "num_classes": 5,
+  "timm_version": "1.0.31",
+  "torch_version": "2.14.1+cu130"
+}

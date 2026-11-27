@@ -1,0 +1,20 @@
+{
+  "img_size": 384,
+  "members": [
+    {
+      "run": "b3_cw_384",
+      "weights": "b3_cw_384.pth",
+      "config": "b3_cw_384.json"
+    },
+    {
+      "run": "b4ns_cw_384",
+      "weights": "b4ns_cw_384.pth",
+      "config": "b4ns_cw_384.json"
+    },
+    {
+      "run": "b3_cw_384_v3",
+      "weights": "b3_cw_384_v3.pth",
+      "config": "b3_cw_384_v3.json"
+    }
+  ]
+}

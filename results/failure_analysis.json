@@ -1,0 +1,12 @@
+{
+  "errors": 64,
+  "caught_by_referral": 34,
+  "wrong_grade_correct_referral": 17,
+  "silent_errors": 13,
+  "silent_by_reason": {
+    "adjacent-grade confusion": 10,
+    "poor image quality": 2,
+    "rare grade (3-4)": 1
+  },
+  "referable_sent_to_routine": 6
+}

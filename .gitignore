@@ -1,0 +1,5 @@
+# local Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
